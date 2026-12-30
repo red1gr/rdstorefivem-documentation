@@ -1,33 +1,27 @@
-# RDSTORE FIVEM DOCUMENTATION
+# RDStore FiveM Documentation
 
-OFFICIAL DOCUMENTATION FOR RDSTORE FIVEM RESOURCES. IT COVERS INSTALLATION GUIDES, CONFIGURATION, TROUBLESHOOTING, AND SUPPORT.
+Installation, configuration and usage guides for RDStore's FiveM resources.
 
-## REPOSITORY STRUCTURE
+**[Read the docs](https://rdstore.gitbook.io/rdstore-docs)**
 
-| PATH | DESCRIPTION |
-|------|-------------|
-| `RDSTORE-DOCS/` | DOCUMENTATION PAGES FOR THE RDSTORE FIVEM RESOURCES |
-| `GITBOOK-DOCS.YAML` | GITBOOK CONFIGURATION USED TO BUILD AND PUBLISH THE DOCS |
-| `LICENSE` | MIT LICENSE |
+## Contents
 
-## WHAT'S COVERED
+| Section  | Covers                                                             |
+| -------- | ------------------------------------------------------------------ |
+| Scripts  | Priority System, Lockers, Interactions, Pharmacy Job, Multijob     |
+| Maps     | Valentine, Pharmacy Map                                            |
+| Guides   | Permissions, HeidiSQL, webhooks, locales, installing and updating  |
 
-- INSTALLATION GUIDES FOR RDSTORE FIVEM RESOURCES
-- CONFIGURATION REFERENCE
-- TROUBLESHOOTING COMMON ISSUES
-- GETTING SUPPORT
+The full index is in [`rdstore-docs/SUMMARY.md`](rdstore-docs/SUMMARY.md).
 
-## PUBLISHING
+## Contributing
 
-THESE DOCS ARE BUILT WITH [GITBOOK](HTTPS://WWW.GITBOOK.COM/) USING THE `GITBOOK-DOCS.YAML` CONFIGURATION. TO PREVIEW OR PUBLISH LOCALLY, CONNECT THE REPOSITORY TO A GITBOOK SPACE.
+Edit the pages in `rdstore-docs/` and open a pull request that says what changed and why. The site is built with [GitBook](https://www.gitbook.com/), configured in `gitbook-docs.yaml`.
 
-## CONTRIBUTING
+## Support
 
-1. FORK THE REPOSITORY.
-2. CREATE A BRANCH FOR YOUR CHANGE.
-3. EDIT THE RELEVANT PAGE IN `RDSTORE-DOCS/`.
-4. OPEN A PULL REQUEST DESCRIBING WHAT YOU CHANGED AND WHY.
+Open an issue with the resource name, your server setup and the steps you followed.
 
-## SUPPORT
+## License
 
-IF A GUIDE DOESN'T SOLVE YOUR PROBLEM, OPEN AN ISSUE IN THIS REPOSITORY WITH THE RESOURCE NAME, YOUR FIVEM SERVER SETUP, AND THE STEPS YOU FOLLOWED.
+[MIT](LICENSE)
